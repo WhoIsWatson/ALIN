@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512"
+     role="img" aria-labelledby="title">
+
+  <title id="title">ALIN Project Mark</title>
+
+  <rect width="512" height="512"
+        fill="#090b0e"/>
+
+  <g fill="none" stroke="#c6cbd2"
+     stroke-width="17"
+     stroke-linejoin="miter">
+
+    <path d="M100 365L256 120L412 365"/>
+    <path d="M162 270H350"/>
+  </g>
+
+  <path d="M216 405H296"
+        stroke="#849a8c"
+        stroke-width="3"/>
+</svg>

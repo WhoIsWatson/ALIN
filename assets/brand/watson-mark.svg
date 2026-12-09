@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512"
+     role="img" aria-labelledby="title">
+
+  <title id="title">Watson Engineering Mark</title>
+
+  <rect width="512" height="512"
+        fill="#090b0e"/>
+
+  <rect x="28" y="28"
+        width="456" height="456"
+        fill="none"
+        stroke="#303740"
+        stroke-width="2"/>
+
+  <path d="M100 158L177 342L256 218L335 342L412 158"
+        fill="none"
+        stroke="#c6cbd2"
+        stroke-width="19"
+        stroke-linejoin="miter"/>
+
+  <path d="M216 391H296"
+        stroke="#849a8c"
+        stroke-width="3"/>
+</svg>

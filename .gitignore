@@ -1,0 +1,21 @@
+# Documentation-only repository
+*
+!docs/
+!assets/
+!assets/brand/
+!.gitignore
+!.gitattributes
+!README.md
+!LICENSE.md
+!SECURITY.md
+!CHANGELOG.md
+!docs/BRAND.md
+!docs/ARCHITECTURE.md
+!docs/TECHNOLOGY.md
+!docs/FEATURES.md
+!docs/SDK.md
+!docs/ROADMAP.md
+!docs/BENCHMARKS.md
+!assets/brand/alin-banner.svg
+!assets/brand/alin-mark.svg
+!assets/brand/watson-mark.svg
