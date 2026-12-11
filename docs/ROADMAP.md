@@ -1,39 +1,32 @@
-# Public Roadmap
+# Public Development Roadmap
 
-## Foundation
+## Established Engineering Foundations
 
-Core infrastructure, native architecture,
-and runtime foundations.
+- Native application infrastructure.
+- Modular runtime architecture.
+- Extension contracts.
+- Structured data infrastructure.
+- Persistent communication and storage.
+- Research and simulation foundations.
 
-## Extensibility
+## Current Development Direction
 
-Module lifecycle, scripting infrastructure,
-extension contracts, and developer tooling.
+- Integration reliability.
+- Runtime and SDK refinement.
+- Engineering validation.
+- Documentation and release preparation.
+- Controlled distribution workflows.
 
-## Research Environment
+## Future Development
 
-Controlled scenarios, simulation capabilities,
-and structured evaluation workflows.
+- Expanded developer experience.
+- Product usability improvements.
+- Update and distribution infrastructure.
+- Compatibility and release acceptance.
+- Production readiness evaluation.
 
-## Product Experience
+## Release Objectives
 
-Native interface, configuration, diagnostics,
-and user-oriented workflows.
+The first production release remains an engineering objective rather than an announced release date.
 
-## Distribution Infrastructure
-
-Application packaging, update infrastructure,
-release integrity, and distribution policies.
-
-## Release Engineering
-
-Integration validation, compatibility testing,
-performance evaluation, and release preparation.
-
-## ALIN 1.0
-
-The first production release is an engineering
-target, not an announced release date.
-
-Release readiness depends on documented
-acceptance criteria.
+Completion depends on documented acceptance criteria, integration quality and release readiness.

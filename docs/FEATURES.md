@@ -1,31 +1,29 @@
 # Platform Capabilities
 
-## Native Infrastructure
+## Existing Engineering Capabilities
 
-- Native graphical interface.
-- Core application infrastructure.
-- Runtime status presentation.
-
-## Modular Runtime
-
-- Embedded scripting.
-- Module lifecycle management.
+- Native Windows graphical interface.
+- Core service infrastructure.
+- Embedded Lua execution.
+- Module discovery and lifecycle management.
+- SDK configuration and event contracts.
+- Structured data processing and validation.
+- Persistent interprocess communication.
+- SQLite-based storage infrastructure.
+- Controlled research and simulation scenarios.
 - Runtime diagnostics and statistics.
-- Extension-oriented architecture.
+- Automated engineering validation.
 
-## Research and Simulation
+## Development Areas
 
-- Controlled scenario execution.
-- Interactive training environments.
-- Synthetic and recorded data workflows.
-
-## Engineering Tooling
-
-- Automated validation.
-- Regression testing.
-- Localization infrastructure.
-- Performance measurement.
+- Expanded developer tooling.
+- Runtime compatibility and reliability.
+- Product configuration and user experience.
+- Distribution and update infrastructure.
+- Release acceptance and operational readiness.
 
 ## Availability
 
-Capabilities may be implemented, under validation, or planned. This document does not constitute a commercial feature guarantee.
+These capabilities describe engineering development rather than commercially available features.
+
+Integration maturity varies between components.

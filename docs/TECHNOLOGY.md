@@ -1,16 +1,27 @@
-# Technology
+# Technology Stack
 
-| Technology | Role |
+| Technology | Responsibility |
 | --- | --- |
-| Rust | Core and runtime infrastructure |
-| C++20 | Native application interface |
+| Rust | Core, SDK, runtime and supporting libraries |
+| C++ | Native graphical interface |
+| Win32 | Native Windows application integration |
 | Direct3D 11 | Graphics rendering |
-| Lua 5.5 | Embedded scripting |
-| PowerShell | Development automation |
-| Windows | Current target platform |
+| Dear ImGui | Interface presentation |
+| Lua | Embedded scripting |
+| SQLite | Persistent data storage |
+| SQLx | Database access |
+| Windows Named Pipes | Interprocess communication |
+| Python | Engineering validation and automation |
+| PowerShell | Windows development workflows |
+| Git | Version control and engineering history |
+| Cargo | Rust workspace and dependency management |
 
-## Engineering Approach
+## Platform
 
-Technology choices emphasize maintainability, explicit ownership, predictable execution, and measurable system behavior.
+Windows x64 is the current development target.
 
-Third-party components remain subject to their respective licenses.
+## Engineering Principles
+
+Technology choices prioritize explicit ownership, maintainability, controlled execution and reproducible validation.
+
+Third-party components remain subject to their respective license terms.

@@ -1,29 +1,29 @@
 # ALIN SDK
 
-The ALIN SDK establishes explicit contracts between
-the platform runtime and supported extensions.
+The SDK defines contracts between supported extensions and the platform runtime.
 
-## Capability Areas
+## Contract Areas
 
 - Module metadata and lifecycle.
 - Configuration and settings.
-- Event-oriented interaction.
-- Controlled scenario interfaces.
-- Structured runtime services.
-- Extension compatibility.
+- Event delivery.
+- Runtime context and services.
+- Structured scenario interfaces.
+- Extension registration.
+- Developer validation.
 
-## Design Principles
+## Runtime Integration
 
-Extensions should operate through documented
-contracts and runtime-defined execution boundaries.
+Embedded scripting provides an additional extension environment through runtime-managed interfaces.
 
-Versioning and compatibility policies are intended
-to support predictable ecosystem evolution.
+The architecture separates extension contracts from application infrastructure.
+
+## Compatibility
+
+Versioning, compatibility and predictable lifecycle behavior are continuing engineering priorities.
 
 ## Availability
 
-The SDK remains under active development.
+No public SDK distribution or stable external API is currently announced.
 
-This overview does not provide implementation
-source, a public SDK package, or an API stability
-guarantee.
+This document does not disclose proprietary implementation details or internal interfaces.

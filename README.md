@@ -3,83 +3,76 @@
 </p>
 
 <p align="center">
-  <strong>Modular architecture. Native performance. Controlled extensibility.</strong>
+  <strong>Native infrastructure. Modular runtime. Controlled extensibility.</strong>
 </p>
 
 <p align="center">
-  Active development / Proprietary software / Public documentation
+  Windows x64 | Rust | C++ | Lua
 </p>
 
 ---
 
 ## Overview
 
-ALIN is a modular native software platform focused on runtime infrastructure, controlled extensibility, research environments, and interactive simulation.
+ALIN is a modular native software platform designed for controlled runtime execution, structured data processing, extensibility, research and simulation.
+
+The platform separates application infrastructure, presentation, execution, data processing and extension contracts into dedicated components.
 
 ## Architecture
 
 ```mermaid
 flowchart TD
-    UI[Native Interface] <--> CORE[Core Infrastructure]
-    CORE --> RT[Runtime Environment]
+    UI[Native Interface] <--> IPC[Communication Layer]
+    IPC <--> CORE[Core Infrastructure]
+    CORE --> RT[Modular Runtime]
+    CORE --> DATA[Data Infrastructure]
+    CORE --> STORE[Persistent Storage]
     RT --> SDK[ALIN SDK]
-    SDK --> MOD[Controlled Modules]
-    MOD --> SIM[Research and Simulation]
+    SDK --> MOD[Controlled Extensions]
 ```
 
-Conceptual architecture. Implementation details remain proprietary.
+This diagram represents architectural responsibilities rather than a complete implementation or deployment topology.
 
 ## Engineering Foundation
 
 | Component | Technology |
 | --- | --- |
-| Core and runtime | Rust |
-| Native interface | C++20 |
+| Core infrastructure | Rust |
+| Runtime | Rust and Lua |
+| SDK | Rust |
+| Native interface | C++ and Dear ImGui |
 | Graphics | Direct3D 11 |
-| Scripting | Lua 5.5 |
-| Extension architecture | ALIN SDK |
-| Target platform | Windows |
+| Communication | Windows Named Pipes |
+| Storage | SQLite |
+| Engineering automation | Python and PowerShell |
+| Target platform | Windows x64 |
 
-## Technical Documentation
+## Documentation
 
-| Document | Description |
-| --- | --- |
-| [Architecture](docs/ARCHITECTURE.md) | System design |
-| [Capabilities](docs/FEATURES.md) | Platform capabilities |
-| [Technology](docs/TECHNOLOGY.md) | Technology stack |
-| [SDK](docs/SDK.md) | Extension architecture |
-| [Roadmap](docs/ROADMAP.md) | Development direction |
-| [Validation](docs/BENCHMARKS.md) | Testing methodology |
-| [Security](SECURITY.md) | Security principles |
-| [Changelog](CHANGELOG.md) | Documentation history |
-| [Visual Identity](docs/BRAND.md) | Design standards |
-
-## Engineering Principles
-
-- Explicit architectural responsibilities.
-- Controlled module execution.
-- Versioned extension contracts.
-- Measurable performance objectives.
-- Reproducible engineering validation.
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Platform Capabilities](docs/FEATURES.md)
+- [Technology Stack](docs/TECHNOLOGY.md)
+- [Extension Architecture](docs/SDK.md)
+- [Development Roadmap](docs/ROADMAP.md)
+- [Performance and Validation](docs/BENCHMARKS.md)
+- [Security Principles](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+- [Visual Identity](docs/BRAND.md)
 
 ## Development Status
 
 ALIN is under active development.
-No production release date has been announced.
+
+Existing engineering capabilities do not constitute a production release or a commercial availability guarantee.
 
 ## Source Availability
 
-ALIN is proprietary software.
-This repository contains documentation and project identity materials only.
+This repository contains public documentation and project identity materials.
 
-See the [rights notice](LICENSE.md).
+See [LICENSE.md](LICENSE.md) for applicable rights and restrictions.
 
 ---
 
 <p align="center">
   <strong>WATSON / INDEPENDENT ENGINEERING</strong>
-</p>
-
-<p align="center">
-  Nothing unnecessary. Nothing accidental.
 </p>
